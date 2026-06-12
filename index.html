@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Prajwal Chouri - Premium E-Portfolio. Full-Stack Developer & Software Engineer. View my projects, skills, experience, and get in touch.">
+  <meta name="keywords" content="Prajwal Chouri, Portfolio, Web Developer, Full-Stack Engineer, Software Developer, React, Node.js">
+  <meta name="author" content="Prajwal Chouri">
+  <title>Prajwal Chouri | Full-Stack Developer Portfolio</title>
+  
+  <!-- Styling -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       NAVIGATION HEADER
+       ========================================== -->
+  <header id="header">
+    <div class="container nav-container">
+      <a href="#hero" class="logo" id="logo">
+        <span>&lt;</span>Prajwal.C<span>/&gt;</span>
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      
+      <div class="nav-controls">
+        <button class="theme-btn" id="theme-toggle" aria-label="Toggle Theme">
+          <i data-lucide="moon" class="moon-icon"></i>
+          <i data-lucide="sun" class="sun-icon"></i>
+        </button>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+          <i data-lucide="menu" id="menu-icon"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================
+         HERO SECTION
+         ========================================== -->
+    <section id="hero" class="hero">
+      <div class="shape-bg"></div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="hero-tagline">Welcome to my space</span>
+          <h1 class="hero-title">Building Web Solutions with <span class="text-gradient">Precision</span></h1>
+          <div class="hero-subtitle">
+            <span>I am a </span><span class="typed-text" id="typed-text"></span><span class="cursor">&nbsp;</span>
+          </div>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">
+              View Work <i data-lucide="arrow-right"></i>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              Let's Connect
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number">3+</span>
+              <span class="stat-label">Years of Exp.</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">15+</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Client Happiness</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="hero-visual reveal delay-2">
+          <div class="avatar-wrapper">
+            <!-- Fallback gradient styling in case image generation is not completed yet -->
+            <img src="assets/profile.png" alt="Prajwal Chouri Avatar" class="avatar-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="avatar-fallback" style="display:none; width:100%; height:100%; justify-content:center; align-items:center; background:var(--primary-gradient); border-radius:inherit; font-family:var(--font-heading); font-size:4rem; color:white; font-weight:800;">PC</div>
+          </div>
+          <div class="float-elem float-1">
+            <i data-lucide="code" class="text-gradient"></i>
+            <span>React & Node</span>
+          </div>
+          <div class="float-elem float-2">
+            <i data-lucide="database" style="color: #a855f7;"></i>
+            <span>MongoDB & SQL</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         ABOUT ME SECTION
+         ========================================== -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>About Me</h2>
+          <p>Get to know my story, passions, and how I can help bring your ideas to life.</p>
+        </div>
+        
+        <div class="about-grid">
+          <div class="about-card glass-panel reveal">
+            <div class="about-card-header">
+              <span class="about-badge">Overview</span>
+              <h3>Software Engineer</h3>
+            </div>
+            <p>
+              I am a dedicated Full-Stack Developer based in India. I love designing clean, robust architectures and combining them with delightful, high-fidelity user interfaces.
+            </p>
+            <p>
+              My goal is always to deliver robust codebases that scale, paired with smooth interactive visual designs that captivate the end user.
+            </p>
+            <div class="about-details">
+              <div class="detail-item">
+                <span class="detail-label">Email</span>
+                <span class="detail-value">prajwal.chouri@gmail.com</span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Location</span>
+                <span class="detail-value">India</span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Education</span>
+                <span class="detail-value">B.E. Computer Science</span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Status</span>
+                <span class="detail-value" style="color: #10b981;">Available for Projects</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="about-info reveal delay-2">
+            <h3>I love bridging the gap between design and development</h3>
+            <p>
+              Whether it's building interactive dashboards, setting up secure REST APIs, or writing automation scripts, I approach every project with a passion for quality and performance.
+            </p>
+            
+            <div class="about-cards-row">
+              <div class="info-mini-card glass-panel">
+                <i data-lucide="monitor" class="info-icon"></i>
+                <h4>Frontend Wizard</h4>
+                <p>Creating highly responsive layouts, sleek custom transitions, and functional modular interfaces.</p>
+              </div>
+              <div class="info-mini-card glass-panel">
+                <i data-lucide="server" class="info-icon"></i>
+                <h4>Backend Specialist</h4>
+                <p>Developing robust server logic, scalable DB schemas, and secure communication channels.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SKILLS SECTION
+         ========================================== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Professional Skills</h2>
+          <p>My toolkit consists of modern web languages, frameworks, and system utilities.</p>
+        </div>
+        
+        <div class="skills-grid">
+          <div class="skills-column glass-panel reveal">
+            <h3><i data-lucide="terminal"></i> Software Engineering Core</h3>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Frontend (React / Next.js / TypeScript)</span>
+                  <span class="skill-percentage" data-target="90">0%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-width="90%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Backend (Node.js / Express / Python)</span>
+                  <span class="skill-percentage" data-target="85">0%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-width="85%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Databases (MongoDB / SQL / Redis)</span>
+                  <span class="skill-percentage" data-target="80">0%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-width="80%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">API Design & Security (REST / GraphQL)</span>
+                  <span class="skill-percentage" data-target="85">0%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-width="85%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="skills-column glass-panel reveal delay-2">
+            <h3><i data-lucide="settings"></i> Tools & Operations</h3>
+            <div class="skills-list" style="margin-bottom: 32px;">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">DevOps & Cloud (Docker, AWS)</span>
+                  <span class="skill-percentage" data-target="75">0%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-width="75%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Git Version Control & CI/CD</span>
+                  <span class="skill-percentage" data-target="90">0%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-width="90%"></div>
+                </div>
+              </div>
+            </div>
+            
+            <h3>Tools I Work With</h3>
+            <div class="tools-flex">
+              <div class="tool-card glass-panel">
+                <i data-lucide="github"></i><span>GitHub</span>
+              </div>
+              <div class="tool-card glass-panel">
+                <i data-lucide="figma"></i><span>Figma</span>
+              </div>
+              <div class="tool-card glass-panel">
+                <i data-lucide="cpu"></i><span>VS Code</span>
+              </div>
+              <div class="tool-card glass-panel">
+                <i data-lucide="cloud"></i><span>Vercel</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         PROJECTS SECTION
+         ========================================== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Featured Projects</h2>
+          <p>A handpicked selection of application builds that showcase my development standards.</p>
+        </div>
+        
+        <div class="portfolio-filters reveal">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="frontend">Frontend</button>
+          <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+          <button class="filter-btn" data-filter="design">UI/UX Design</button>
+        </div>
+        
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <div class="project-card glass-panel reveal" data-category="fullstack">
+            <div class="project-img-wrapper">
+              <img src="assets/project1.png" alt="TaskFlow Platform" class="project-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="project-img-fallback" style="display:none; width:100%; height:100%; background:var(--primary-gradient); justify-content:center; align-items:center; color:white; font-family:var(--font-heading); font-size:1.5rem; font-weight:700;">TaskFlow Platform</div>
+              <div class="project-overlay">
+                <a href="#" class="overlay-btn" aria-label="View Github Code"><i data-lucide="github"></i></a>
+                <a href="#" class="overlay-btn" aria-label="Visit Website Demo"><i data-lucide="external-link"></i></a>
+              </div>
+            </div>
+            <div class="project-content">
+              <span class="project-category">Full-Stack Platform</span>
+              <h3 class="project-title">TaskFlow Management Hub</h3>
+              <p class="project-desc">A collaborative team project dashboard featuring real-time kanban boards, live chat rooms, and automated productivity analytics.</p>
+              <div class="project-tags">
+                <span class="tag-badge">React</span>
+                <span class="tag-badge">Node.js</span>
+                <span class="tag-badge">Socket.io</span>
+                <span class="tag-badge">MongoDB</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card glass-panel reveal delay-1" data-category="frontend">
+            <div class="project-img-wrapper">
+              <img src="assets/project2.png" alt="Aether Finance Dashboard" class="project-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="project-img-fallback" style="display:none; width:100%; height:100%; background:var(--primary-gradient); justify-content:center; align-items:center; color:white; font-family:var(--font-heading); font-size:1.5rem; font-weight:700;">Aether Finance</div>
+              <div class="project-overlay">
+                <a href="#" class="overlay-btn" aria-label="View Github Code"><i data-lucide="github"></i></a>
+                <a href="#" class="overlay-btn" aria-label="Visit Website Demo"><i data-lucide="external-link"></i></a>
+              </div>
+            </div>
+            <div class="project-content">
+              <span class="project-category">Frontend Engineering</span>
+              <h3 class="project-title">Aether Crypto Dashboard</h3>
+              <p class="project-desc">Interactive fintech panel showing detailed real-time market indices, candlestick charting integrations, and currency swap modules.</p>
+              <div class="project-tags">
+                <span class="tag-badge">Next.js</span>
+                <span class="tag-badge">Chart.js</span>
+                <span class="tag-badge">TailwindCSS</span>
+                <span class="tag-badge">CoinGecko API</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-card glass-panel reveal delay-2" data-category="design">
+            <div class="project-img-wrapper">
+              <img src="assets/project3.png" alt="Nova E-Commerce App" class="project-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="project-img-fallback" style="display:none; width:100%; height:100%; background:var(--primary-gradient); justify-content:center; align-items:center; color:white; font-family:var(--font-heading); font-size:1.5rem; font-weight:700;">Nova Design</div>
+              <div class="project-overlay">
+                <a href="#" class="overlay-btn" aria-label="View Github Code"><i data-lucide="github"></i></a>
+                <a href="#" class="overlay-btn" aria-label="Visit Website Demo"><i data-lucide="external-link"></i></a>
+              </div>
+            </div>
+            <div class="project-content">
+              <span class="project-category">UI/UX Design Concept</span>
+              <h3 class="project-title">Nova Augmented Wearables</h3>
+              <p class="project-desc">A premium modern landing page design for luxury AR glasses, featuring high-fidelity interactive elements and elegant micro-animations.</p>
+              <div class="project-tags">
+                <span class="tag-badge">HTML5</span>
+                <span class="tag-badge">CSS Grid</span>
+                <span class="tag-badge">Figma Draft</span>
+                <span class="tag-badge">GSAP</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         EXPERIENCE SECTION
+         ========================================== -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Professional History</h2>
+          <p>My career journey and professional milestones so far.</p>
+        </div>
+        
+        <div class="timeline">
+          <!-- Item 1 -->
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-panel">
+              <span class="timeline-date">2024 - Present</span>
+              <h3 class="timeline-title">Software Engineer II</h3>
+              <div class="timeline-company">Acuity Software Solutions</div>
+              <p class="timeline-desc">Leading development of scalable cloud applications, refactoring complex code bases to boost performance by 35%, and mentoring junior engineers.</p>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-panel">
+              <span class="timeline-date">2022 - 2024</span>
+              <h3 class="timeline-title">Full-Stack Web Developer</h3>
+              <div class="timeline-company">WebLaunch Studio</div>
+              <p class="timeline-desc">Built custom e-commerce and interactive client dashboard solutions. Designed secure REST APIs, optimized DB queries, and integrated multi-tenant authorization.</p>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-panel">
+              <span class="timeline-date">2018 - 2022</span>
+              <h3 class="timeline-title">Bachelor of Engineering in CS</h3>
+              <div class="timeline-company">Technical University</div>
+              <p class="timeline-desc">Graduated with honors. Specialized in data structures, web application development, and software architecture designs. Built multiple academic group projects.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         CONTACT SECTION
+         ========================================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Get In Touch</h2>
+          <p>Have an interesting project, job offer, or just want to say hi? Send me a message!</p>
+        </div>
+        
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-card glass-panel">
+              <div class="contact-icon-wrapper">
+                <i data-lucide="mail"></i>
+              </div>
+              <div class="contact-card-content">
+                <h4>Email Address</h4>
+                <p><a href="mailto:prajwal.chouri@gmail.com">prajwal.chouri@gmail.com</a></p>
+              </div>
+            </div>
+
+            <div class="contact-card glass-panel">
+              <div class="contact-icon-wrapper">
+                <i data-lucide="map-pin"></i>
+              </div>
+              <div class="contact-card-content">
+                <h4>Current Location</h4>
+                <p>India</p>
+              </div>
+            </div>
+
+            <div class="contact-card glass-panel">
+              <div class="contact-icon-wrapper">
+                <i data-lucide="calendar"></i>
+              </div>
+              <div class="contact-card-content">
+                <h4>Working Hours</h4>
+                <p>Mon - Fri: 9:00 AM - 6:00 PM IST</p>
+              </div>
+            </div>
+
+            <div class="contact-socials">
+              <a href="#" class="social-circle" aria-label="Github Profile"><i data-lucide="github"></i></a>
+              <a href="#" class="social-circle" aria-label="LinkedIn Profile"><i data-lucide="linkedin"></i></a>
+              <a href="#" class="social-circle" aria-label="Twitter Profile"><i data-lucide="twitter"></i></a>
+            </div>
+          </div>
+
+          <div class="contact-form-wrapper reveal delay-2">
+            <form id="portfolio-contact-form" class="contact-form glass-panel" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <input type="text" id="contact-name" name="name" class="form-control" placeholder=" " required>
+                  <label for="contact-name" class="form-label">Full Name</label>
+                </div>
+                <div class="form-group">
+                  <input type="email" id="contact-email" name="email" class="form-control" placeholder=" " required>
+                  <label for="contact-email" class="form-label">Email Address</label>
+                </div>
+              </div>
+              <div class="form-group">
+                <input type="text" id="contact-subject" name="subject" class="form-control" placeholder=" " required>
+                <label for="contact-subject" class="form-label">Subject</label>
+              </div>
+              <div class="form-group">
+                <textarea id="contact-message" name="message" class="form-control" placeholder=" " required></textarea>
+                <label for="contact-message" class="form-label">Your Message</label>
+              </div>
+              
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                Send Message <i data-lucide="send"></i>
+              </button>
+              
+              <div id="form-feedback" class="form-status"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer>
+    <div class="container footer-content">
+      <a href="#hero" class="logo">
+        <span>&lt;</span>Prajwal.C<span>/&gt;</span>
+      </a>
+      <p class="footer-copyright">&copy; 2026 Prajwal Chouri. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Icons & Logic -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="script.js"></script>
+</body>
+</html>
